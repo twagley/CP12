@@ -9,8 +9,7 @@
 			content="width=device-width, initial-scale=1">
 
 		<title>
-			drapak.ca - 
-			Computer Programming 12: 
+			Wagley CP12: 
 			OUTPUT - Adding elements to an output HTML element
 		</title>
 		<meta 
@@ -25,8 +24,8 @@
 
 				
 	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css">
-		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
-		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/js/bootstrap.min.js"></script>		
+		<script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+	
 		
 		<link rel="stylesheet" type="text/css" href="css/general.css">
 		
@@ -48,6 +47,7 @@
 			Change log:
 				16. April 2018		- created!											-Drapak
 				17. April 2018		- adding tables - may have to break into two pages	-Drapak
+				Nov 30, 2026	Minor updates, plus improved directions regarding DOMs.	- Wagley
 		-->
 
 		<style>
@@ -57,7 +57,8 @@
 	<body>
 		<!--#include virtual="/masthead.html" -->
 		<header>
-			//OUTPUT: <em>Adding elements directly to an output HTML element</em>
+            <a href="https://twagley.github.io/CP12/index.html"> MAIN  </a>
+            //OUTPUT: <em>Adding elements directly to an output HTML element</em>
 		</header>
 
 		<article>
@@ -76,7 +77,7 @@
 				<span class="langstyle">//PROCESS:</span> 
 					<code>
 						newImageElement.src = 
-						<var>"http://drapak.ca/cpg/img/link-up.png";</var>
+						<var>"https://twagley.github.io/CP12/img/link-up.png";</var>
 					</code> <br>
 					<span class="indent">— 
 						adds a source link to the image element
@@ -149,8 +150,13 @@
 				Using <code>.innerHTML</code> can make that take a long time because it has to convert and interpret the
 				HTML code into the internal data structures of the web browser.
 			</p>
+			<p>
+				The <strong>Document Object Model (DOM)</strong> is an application programming interface (API) that represents a web page as a tree of objects in memory 
+				so scripts like JavaScript can read and change its structure, style, and content.
+			</p>
 			
 			<h2>The Document Object Model - DOM</h2>
+			<p>Code:</p>
 			<pre><code>&lt;html>
 	&lt;head>
 		&lt;meta name="author" description="Ford Prefect">
@@ -177,6 +183,7 @@
 		&lt;/ol> 
 	&lt;/body>
 &lt;/html></code></pre>
+<p> DOM: </p>
 <pre><code><strong>html</strong>
 |---<strong>head</strong>
 |    |--<strong>meta</strong>
@@ -225,7 +232,7 @@
 			
 			<p>
 				And it also turns out that this <strong>it also easier and cleaner to code!</strong>
-				Take a look at the code examples below.
+				Take a look at the code examples below. You can click each multiple times! <br>
 				Notice how it is easier to read and there are less places to make mistakes?
 				That is why many programmers prefer to output elements this way.
 			</p>
@@ -306,7 +313,7 @@
 	
 	</span><span class="sc43">// link the image source</span><span class="sc41">
 	</span><span class="sc46">imageElement.src</span><span class="sc41"> 
-		</span><span class="sc50">=</span><span class="sc41"> </span><span class="sc49">'http://drapak.ca/cpg/img/pacman/pacmanGhostFlash2.png'</span><span class="sc50">;</span><span class="sc41">
+		</span><span class="sc50">=</span><span class="sc41"> </span><span class="sc49">'https://twagley.github.io/CP12/pacman/pacmanGhostFlash2.png'</span><span class="sc50">;</span><span class="sc41">
 	
 	</span><span class="sc43">// add the id</span><span class="sc41">
 	</span><span class="sc46">imageElement.id</span><span class="sc41"> </span><span class="sc50">=</span><span class="sc41"> </span><span class="sc49">'imageID'</span><span class="sc50">;</span><span class="sc41">
@@ -593,7 +600,7 @@
 				
 				// link the image source
 				imageElement.src 
-					= 'http://drapak.ca/cpg/img/pacman/pacmanGhostFlash2.png';
+					= 'https://twagley.github.io/CP12/pacman/pacmanGhostFlash2.png';
 				
 				// add the id
 				imageElement.id = 'imageID';
