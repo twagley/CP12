@@ -57,7 +57,7 @@
 			}
 			iframe,	embed {
 				width: 100%;
-				max-width: 800px;
+				max-width: 1600px;
 				aspect-ratio: 16 / 9;
 				display: block;
 			}
