@@ -8,7 +8,7 @@
 			content="width=device-width, initial-scale=1">
 		
 		<title>
-			drapak.ca - Computer Programming: 
+			Wagley CP12: 
 			PROCESS - Using two dimensional arrays and nested loops
 		</title>
 		<meta 
@@ -22,8 +22,7 @@
 			content="Halifax, Nova Scotia, computer programming, Javascript, teaching, learning resources">
 
 	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css">
-		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
-		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/js/bootstrap.min.js"></script>		
+		<script src="https://code.jquery.com/jquery-4.0.0.js"></script>	
 		
 		<link rel="stylesheet" type="text/css" href="css/general.css">
 		
@@ -46,6 +45,7 @@
 				28. April 2017	- changed style of examples						- Drapak
 				9. Dec 2018 	- updated style									- Drapak
 				1. January 2018	- fixed array numbering							- Drapak
+				Nov 30, 2026	- Minor updates, change live code example width, added color to example comments	- Wagley
 			-->
 
 		<style>
@@ -55,6 +55,12 @@
 				height: 	30px;
 				border: 	1px solid black;
 			}
+			iframe,	embed {
+				width: 100%;
+				max-width: 800px;
+				aspect-ratio: 16 / 9;
+				display: block;
+			}
 		</style>
 	</head>
 
@@ -62,7 +68,8 @@
 		<!--#include virtual="/masthead.html" -->	
 		
 		<header>
-			//PROCESS: <em>Using two dimensional arrays and nested loops</em>
+            <a href="https://twagley.github.io/CP12/index.html"> MAIN  </a>
+            //PROCESS: <em>Using two dimensional arrays and nested loops</em>
 		</header>
 		
 		<article>
@@ -74,8 +81,8 @@
 				</span><br>
 				<pre><code>//PROCESS: use a nested loop to go through the rows and columns of the two-dimensional array
 var loopThroughArray = function ( exampleArray ) {
-	for ( row in exampleArray ) {			// loop through each ROW of the array
-		for ( column in exampleArray[ row ] ) {	// loop through each COLUMN of that row
+	for ( row in exampleArray ) {			<span class = "commentText">// loop through each ROW of the array</span>
+		for ( column in exampleArray[ row ] ) {	<span class = "commentText">// loop through each COLUMN of that row</span>
 			// do something with exampleArray[ row ][ column ]
 
 		}
@@ -249,7 +256,7 @@ var loopThroughArray = function ( exampleArray ) {
     </span><span class="sc11">outputGridCode</span><span class="sc10">(</span><span class="sc0"> </span><span class="sc11">gridCode</span><span class="sc0"> </span><span class="sc10">);</span><span class="sc0">
 </span><span class="sc10">}</span></code></pre>
 
-			<h2><a href="https://www.khanacademy.org/computer-programming/live-example-draw-a-maze/4749109846736896">Live example: Draw a maze</a></h2> 
+			<h2>Live example: Draw a maze</a></h2> 
 			<script src="https://www.khanacademy.org/computer-programming/live-example-draw-a-maze/4749109846736896/embed.js?editor=yes&amp;buttons=no&amp;author=no&amp;embed=yes"></script>
 		</article>
 		<!--#include virtual="/footer.html" -->		
