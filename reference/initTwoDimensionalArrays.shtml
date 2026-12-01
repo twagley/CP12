@@ -40,6 +40,7 @@
 			Change log:
 				11. November 2015	-created									- Drapak
 				9. Dec 2018			- updated style 							- Drapak
+				Nov 30, 2026	- Minor updates, changed comment color in examples.
 		-->
 
 		<script>
@@ -49,6 +50,9 @@
 		<style>
 			td, th {
 				padding: 8px;
+			}
+			.commentText{
+				color: green;
 			}
 		</style>
 	</head>
@@ -63,10 +67,10 @@
 				<span class="indent langstyle">//INIT:</span>  <span class="indent">&mdash; define a two dimensional array</span><br>
 				
 				<pre><code>var exampleArr	=[	// rows 0-3, columns 0-3
-	[0,1,0,0], // row 0 = exampleArr [ 0 ]
-	[0,1,1,0], // row 1 = exampleArr [ 1 ]
-	[0,0,1,0], // row 2 = exampleArr [ 2 ]
-	[0,0,1,0]  // row 3 = exampleArr [ 3 ]
+	[0,1,0,0], <span class = "commentText">// row 0 = exampleArr [ 0 ]</span>
+	[0,1,1,0], <span class = "commentText">// row 1 = exampleArr [ 1 ]</span>
+	[0,0,1,0], <span class = "commentText">// row 2 = exampleArr [ 2 ]</span>
+	[0,0,1,0]  <span class = "commentText">// row 3 = exampleArr [ 3 ]</span>
 ];</code></pre>
 			</p>
 			
@@ -79,13 +83,13 @@
 			
 			<pre><code>
 var <var>colourArray</var> =[
-	"Red", 			<var>// element 0</var>
-	"Orange", 		<var>// element 1</var>
-	"Yellow", 		<var>// element 2</var>
-	"Green", 		<var>// element 3</var>
-	"Blue", 		<var>// element 4</var>
-	"Indigo", 		<var>// element 5</var>
-	"Violet"		<var>// element 6</var>
+	"Red", 			<var class = "commentText">// element 0</var>
+	"Orange", 		<var class = "commentText">// element 1</var>
+	"Yellow", 		<var class = "commentText">// element 2</var>
+	"Green", 		<var class = "commentText">// element 3</var>
+	"Blue", 		<var class = "commentText">// element 4</var>
+	"Indigo", 		<var class = "commentText">// element 5</var>
+	"Violet"		<var class = "commentText">// element 6</var>
 ];</code></pre>
 			
 			<p>...will create <var>colorArray</var> with the following structure:</p>
@@ -119,10 +123,10 @@ var <var>colourArray</var> =[
 			
 			<pre><code>
 var <var>sampleArray</var> =<strong>[</strong>	
-	[ <var>"Cyan"</var>, 	<var>"Yellow"</var>, 	<var>"Magenta"</var>	]<strong>,</strong>		<var>// row 0</var>
-	[ <var>1</var>, 		<var>2</var>, 		<var>3</var>		]<strong>,</strong>		<var>// row 1</var>
-	[ <var>"a"</var>, 		<var>"b"</var>, 		<var>"c"</var>		]<strong>,</strong>		<var>// row 2</var>
-	[ <var>"gold"</var>, 	<var>"silver"</var>, 	<var>"bronze"</var>		]		<var>// row 3</var>
+	[ <var>"Cyan"</var>, 	<var>"Yellow"</var>, 	<var>"Magenta"</var>	]<strong>,</strong>		<var class = "commentText">// row 0</var>
+	[ <var>1</var>, 		<var>2</var>, 		<var>3</var>		]<strong>,</strong>		<var class = "commentText">// row 1</var>
+	[ <var>"a"</var>, 		<var>"b"</var>, 		<var>"c"</var>		]<strong>,</strong>		<var class = "commentText">// row 2</var>
+	[ <var>"gold"</var>, 	<var>"silver"</var>, 	<var>"bronze"</var>		]		<var class = "commentText">// row 3</var>
 <strong>];</strong></code></pre>
 			
 			<p>
@@ -279,7 +283,7 @@ var <var>sampleArray</var> =<strong>[</strong>
 			<h2>Learn more</h2>
 			<ul>
 				<li>
-					drapak.ca's
+					twagley.github's
 					<a href="processUsingTwoDimensionalArrays.shtml">
 						Using two-dimensional arrays and nested loops
 					</a>

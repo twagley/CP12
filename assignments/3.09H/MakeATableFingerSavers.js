@@ -48,72 +48,70 @@ var createDwarfArray = function () {
 */
 
 
-//INIT: create an array of objects of the best goalies of all time
-// from: https://www.nhl.com/news/top-10-nhl-goalies-for-2018-19-season/c-299839210
+//INIT: create an array of awesome goalies
+// (updated 2026)
 var goaliesArr = [
-	{
-		rank:					1,
-		name:					"Sergei Bobrovsky",
-		team:					"Columbus Blue Jackets",
-		savePercentage:			0.921,
-		goalsAgainstAverage:	2.42,
-		trivia:					""
-	},
-	{
-		rank:					2,
-		name:					"Braden Holtby",
-		team:					"Washington Capitals",
-		savePercentage:			0.907,
-		goalsAgainstAverage:	2.99,
-		trivia:					""
-	},	{
-		rank:					3,
-		name:					"Andrei Vasilevskiy",
-		team:					"Tampa Bay Lightning",
-		savePercentage:			0.920,
-		goalsAgainstAverage:	2.62,
-		trivia:					""
-	},	{
-		rank:					4,
-		name:					"Connor Hellebuyck",
-		team:					"Winnipeg Jets",
-		savePercentage:			0.924,
-		goalsAgainstAverage:	2.36,
-		trivia:					""
-	},	{
-		rank:					5,
-		name:					"Jonathan Quick",
-		team:					"Los Angeles Kings",
-		savePercentage:			0.915,
-		goalsAgainstAverage:	2.26,
-		trivia:					""
-	},	{
-		rank:					6,
-		name:					"Marc-Andre Fleury",
-		team:					"Vegas Golden Knights",
-		savePercentage:			0.927,
-		goalsAgainstAverage:	2.24,
-		trivia:					""
-	},	{
-		rank:					7,
-		name:					"Pekka Rinne",
-		team:					"Nashville Predators",
-		savePercentage:			0.927,
-		goalsAgainstAverage:	2.31,
-		trivia:					""
-	},	{
-		rank:					8,
-		name:					"Tuukka Rask",
-		team:					"Boston Bruins",
-		savePercentage:			0.923,
-		goalsAgainstAverage:	2.19,
-		trivia:					""
-	},	
+  {
+    "name": "Connor Hellebuyck",
+    "team": "Winnipeg Jets",
+    "savePercentage": 0.916,
+    "goalsAgainstAverage": 2.59,
+    "triviaFact": "He was drafted in the 5th round (130th overall) in 2012 while playing for the Odessa Jackalopes of the NAHL, before going on to win multiple Vezina Trophies."
+  },
+  {
+    "name": "Andrei Vasilevskiy",
+    "team": "Tampa Bay Lightning",
+    "savePercentage": 0.916,
+    "goalsAgainstAverage": 2.51,
+    "triviaFact": "Nicknamed 'The Big Cat,' he recorded a shutout in five consecutive series-clinching playoff games between 2020 and 2021."
+  },
+  {
+    "name": "Igor Shesterkin",
+    "team": "New York Rangers",
+    "savePercentage": 0.917,
+    "goalsAgainstAverage": 2.51,
+    "triviaFact": "Before coming to North America, he won the KHL Gagarin Cup twice with SKA Saint Petersburg and Olympic gold with the Olympic Athletes from Russia in 2018."
+  },
+  {
+    "name": "Ilya Sorokin",
+    "team": "New York Islanders",
+    "savePercentage": 0.914,
+    "goalsAgainstAverage": 2.62,
+    "triviaFact": "He was drafted in the same 2014 NHL Draft class as longtime friend and cross-town rival Igor Shesterkin, selected just 40 picks earlier."
+  },
+  {
+    "name": "Juuse Saros",
+    "team": "Nashville Predators",
+    "savePercentage": 0.912,
+    "goalsAgainstAverage": 2.74,
+    "triviaFact": "Listed at 5'11\", he is one of the shortest starting goaltenders in the modern NHL era, defying the league's trend toward towering netminders."
+  },
+  {
+    "name": "Sergei Bobrovsky",
+    "team": "Florida Panthers",
+    "savePercentage": 0.910,
+    "goalsAgainstAverage": 2.64,
+    "triviaFact": "He went undrafted into the NHL and broke into the league with the Philadelphia Flyers in 2010 before winning two Vezina Trophies with Columbus and a Stanley Cup with Florida."
+  },
+  {
+    "name": "Jake Oettinger",
+    "team": "Dallas Stars",
+    "savePercentage": 0.910,
+    "goalsAgainstAverage": 2.53,
+    "triviaFact": "In Game 7 of the 2022 First Round against Calgary, he made 64 saves—the second-most in a Game 7 in NHL history—in an overtime loss."
+  },
+  {
+    "name": "Marc-André Fleury",
+    "team": "Minnesota Wild",
+    "savePercentage": 0.911,
+    "goalsAgainstAverage": 2.68,
+    "triviaFact": "Known for his love of pranks, he once famously hid inside an equipment bag to scare teammates and routinely thanks his goalposts with a pat after they stop a puck."
+  }
+
 	
-	// now add the remaining two players:
-	// 9. Frederik Andersen, Toronto Maple Leafs	<-- add to the end of goaliesArr
-	// 10. John Gibson, Anaheim Ducks 				<-- use .push() to add to goaliesArr
-	// Or why not add our very own Nick Fallows! :)
+	// now add two of your favourite goalies:
+	// 9. Your favourite goalie, from your favourite team				<-- add to the end of goaliesArr
+	// 10. Another goalie, maybe from another league because why not?	<-- use .push() to add to goaliesArr
 
 ];
 

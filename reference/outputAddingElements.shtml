@@ -43,6 +43,7 @@
 			Change log:
 				16. April 2018		- created!											-Drapak
 				17. April 2018		- adding tables - may have to break into two pages	-Drapak
+				Nov 30, 2026	Minor updates, plus improved directions regarding DOMs.	- Wagley
 		-->
 
 		<style>
@@ -141,8 +142,13 @@
 				Using <code>.innerHTML</code> can make that take a long time because it has to convert and interpret the
 				HTML code into the internal data structures of the web browser.
 			</p>
+			<p>
+				The <strong>Document Object Model (DOM)</strong> is an application programming interface (API) that represents a web page as a tree of objects in memory 
+				so scripts like JavaScript can read and change its structure, style, and content.
+			</p>
 			
 			<h2>The Document Object Model - DOM</h2>
+			<p>Code:</p>
 			<pre><code>&lt;html>
 	&lt;head>
 		&lt;meta name="author" description="Ford Prefect">
@@ -169,6 +175,7 @@
 		&lt;/ol> 
 	&lt;/body>
 &lt;/html></code></pre>
+<p> DOM: </p>
 <pre><code><strong>html</strong>
 |---<strong>head</strong>
 |    |--<strong>meta</strong>
@@ -217,7 +224,7 @@
 			
 			<p>
 				And it also turns out that this <strong>it also easier and cleaner to code!</strong>
-				Take a look at the code examples below.
+				Take a look at the code examples below. You can click each multiple times! <br>
 				Notice how it is easier to read and there are less places to make mistakes?
 				That is why many programmers prefer to output elements this way.
 			</p>
