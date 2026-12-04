@@ -103,7 +103,7 @@ var loopThroughArrayOfObjects = function ( exampleArr ) {
 				Creating a map from an array of objects with x and y information
 			</h2>
 			<p>
-				Creating programs that make maps is a very cool, but also complicated. 
+				Creating programs that make maps is very cool, but also complicated. 
 			</p>
 			<p>
 				Often programmers will use libraries and map servers to 
@@ -116,7 +116,7 @@ var loopThroughArrayOfObjects = function ( exampleArr ) {
 				A collection of software to make maps is called a 
 				<a href="https://en.wikipedia.org/wiki/Geographic_information_system">
 					Geographic Information System</a>, or <strong>GIS</strong>.
-				It would be a understatement to say that there are good careers in this field.
+				It would be an understatement to say that there are good careers in this field.
 			</p>
 			
 			<h3>Creating your own maps</h3>

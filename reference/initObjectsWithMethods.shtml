@@ -274,7 +274,7 @@ exampleObj.exampleMethod = function () {
 </span><span class="sc0">
 </span><span class="sc5">var</span><span class="sc0"> </span><span class="sc11">animationObj</span><span class="sc0"> </span><span class="sc10">=</span><span class="sc0"> </span><span class="sc10">{</span><span class="sc0">
     </span><span class="sc11">id</span><span class="sc10">:</span><span class="sc0">         </span><span class="sc6">"animateId"</span><span class="sc10">,</span><span class="sc0">
-    </span><span class="sc11">src</span><span class="sc10">:</span><span class="sc0">        </span><span class="sc6">"MsPacMan.png"</span><span class="sc10">,</span><span class="sc0">
+    </span><span class="sc11">src</span><span class="sc10">:</span><span class="sc0">        </span><span class="sc6">"https://twagley.github.io/CP12/assets/sprites/marioGoodGuy.png"</span><span class="sc10">,</span><span class="sc0">
     </span><span class="sc11">width</span><span class="sc10">:</span><span class="sc0">      </span><span class="sc6">"100px"</span><span class="sc10">,</span><span class="sc0">
     </span><span class="sc11">DISTANCE</span><span class="sc10">:</span><span class="sc0">   </span><span class="sc4">24</span><span class="sc10">,</span><span class="sc0">
     </span><span class="sc11">DURATION</span><span class="sc10">:</span><span class="sc0">   </span><span class="sc4">100</span><span class="sc0">
@@ -406,7 +406,7 @@ window.onkeydown	= function (<var>keyEvent</var>) {
 
 			var animationObj = {
 				id:			"animateId",
-				src:		"../assets/MsPacMan.png",
+				src:		"https://twagley.github.io/CP12/assets/sprites/marioGoodGuy.png",
 				width:		"100px",
 				DISTANCE:	24,
 				DURATION:	100
