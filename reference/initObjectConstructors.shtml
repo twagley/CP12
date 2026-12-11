@@ -201,6 +201,7 @@
 				imagine it was changed so that we could create as many objects as we liked, 
 				based on a kind of template.
 				This is called using an <strong>object constructor</strong>.
+				<em>Pay close attention to the comments...</em>
 				
 			</p>
 			
@@ -232,6 +233,8 @@
             </span><span class="sc43">//      .animateRight()</span><span class="sc41">
             </span><span class="sc43">//</span><span class="sc41">
             </span><span class="sc43">//OUTPUT: method to display the image</span><span class="sc41">
+			</span><span class="sc43">//When  .prototype  is used, it makes it so that all future calls on the AnimatedObj object creator will attach whatever you put afterward. It could be a new property, or in this case, a function.</span><span class="sc41"></span>
+			 </span><span class="sc43">//</span><span class="sc41"></span>
             </span><span class="sc46">AnimatedObj.prototype.outputImage</span><span class="sc41">   </span><span class="sc50">=</span><span class="sc47">function</span><span class="sc50">()</span><span class="sc41"> </span><span class="sc50">{</span><span class="sc41">
                 </span><span class="sc43">//console.log('in AnimatedObj.outputImage this.selector=' + this.selector );</span><span class="sc41">
                 
