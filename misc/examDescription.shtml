@@ -34,6 +34,7 @@
 						13. December	- reworked for Fall 2015
 						2. January 2016	- added hints
 						29. May 2017	- Removed claimed ideas
+						Dec 14, 2026	- Changed some of the example programs	- Wagley
 		-->
 
 		<script>
@@ -49,15 +50,19 @@
 		<article>
 			<h2>The Assignment</h2>
 			<p>
-				You are going to individually create a program that demonstrates the skills you have learned this semester.
-				Each of you will choose a different program to make. 
+				You are going to individually create a program that demonstrates the skills you have learned this semester. <br>
+				Each of you will choose a different program to make.  <br>
 				Claim your project early.
 			</p>
 			
 			<p>
-				It is up to you to ensure that you demonstrate all the skills required.
-				Your exam will be marked according to the specific skills you show in your project. 
+				It is up to you to ensure that you demonstrate all the skills required. <br>
+				Your exam will be marked according to the specific skills you show in your project.  <br>
 				You will get credit for that skill if it works naturally and purposefully as part of solving your program's task. 
+			</p>
+			<p>
+				Be extremely cautious about using any code not covered in our course, especially if you wish to use code that has not been written entirely by you. <br>
+				Make sure it is okayed by your instructor, and add references in your comments as well.
 			</p>
 						
 			<h2>Exam evaluation (The exam is worth 20% of your final mark)</h2>
@@ -74,16 +79,19 @@
 			</ul>
 		
 			<h2>Questions to ask before you start</h2>
-			
+			<p>
+				Many programs start on scrap paper (or a whiteboard), laying out the structure of the program before coding ever begins. <br>
+				Doing the same will help you break this giant project into more manageable parts.
+			</p>
 			<ol>
 				<li>What will you program do?</li>
 				<li>What will your user interface look like?</li>
 				<li>What variables and data structures will you need to store information?</li>
 				<li>What will you have to set up during initialization?</li>
 				<li>What will you use for input?</li>
-				<li>Please list the processing functions/methods that will be required:</li>
+				<li>List the processing functions/methods that will be required:</li>
 				<li>What will you do for output?</li>
-				<li>How will you use an object oriented programming in your program?</li>
+				<li>How will you use object oriented programming in your program?</li>
 			</ol>
 			
 			<h2>Saving your work</h2>
@@ -95,28 +103,36 @@
 			<h2>Some examples of applicable programs</h2>
 			<ul>
 				<li>A simple game: A version of X's and O's, hangman, minesweeper, connect four, 2048, checkers, chess</li>
+				<li>A simplified version of that new online game you love</li>
 				<li>A unit-to-unit battle simulator</li>
-				<li>A program to demonstrate properties of physics, chemistry, biology, or another science (eg, the game of life)</li>
-				<li>A fractal generator or math toy</li>
-				<li>A twitter bot</li>
+				<li>A program to demonstrate properties of physics, chemistry, biology, or another science</li>
+				<li>A fractal generator or math toy</li>>
 				<li>A statistics viewer or analyser</li>
 				<li>A random encounter generator</li>
 				<li>An interactive map</li>
-				<li>A sound board</li>
+				<li>A sound board (you could coordinate with an Audio Production student)</li>
 				<li>A inventory checklist</li>
 				<li>An online shopping cart</li>
 				<li>A bank account balancer</li>
 				<li>Team game roster creator</li>
+				<li>NHL shot/goal mapper</li>
 				<li>An online portfolio: photo gallery, sound clips, video clips</li>
 				<li>A dramatic experience creator</li>
-				<li>A military organization tool</li>
 				<li>A car price calculator</li>
 				<li>An interactive graduation ceremony</li>
+				<li>An interactive prom invite</li>
 				<li>A news site</li>
 				<li>A stock monitor</li>
-				<li>and so much more...</li>
 				<li>a dating sim</li>
 				<li>Conway's game of life</li>
+				<li>FPS Aim Trainer</li>
+				<li>Your own version of a classic game: Pong, <a href="https://home.adelphi.edu/~dg18788/breakout1.png">Breakout</a>, Space Invaders...</li>
+				<li>A random maze generator that follows rules when making the maps</li>
+				<li>A character running through a maze, collecting items, and avoiding generated enemies. Maybe with increasing levels or difficulty.</li>
+				<li><a href="https://www.memozor.com/memory-games/for-kids/dinosaurs-2">A memory match game</a></li>
+				<li>A virtual pet</li>
+				<li>and more...</li>
+				<li>and so much more...</li>
 				<br />
 				<li><a href="../demos/SieveExample.html">Sieve of Eratosthenes</a></li>
 				<li><a href="https://www.khanacademy.org/computer-programming/live-example-using-arrays-of-objects-to-create-a-map-of-cities-of-the-world/5512987497070592">A map creator</a></li>	
@@ -132,6 +148,7 @@
 				<li>Have a clear definition of what you want input and what you want to output. This makes the process much easier.</li>
 				<li>When looking online for advice, keep in mind that the quality of publicly available code is iffy. Get me to take a quick look at it...</li>
 			</ul>
+			
 			<!--
 			<h2>Claimed ideas</h2>
 			<ul>
