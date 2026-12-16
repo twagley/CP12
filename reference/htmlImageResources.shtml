@@ -567,8 +567,10 @@
 				"Award_star_(gold).png",
 				"mercedes_star.png",
 				"pink_star_with_gold_trim_png_by_clipartcotttage-d78ehbp.png",
-				"shooting-star-297130_640.png assets/stars/shuriken-153172_640.png",
-				"Silver_star.png assets/stars/Van_Gogh_-_The_Starry_Night.jpg",
+				"shooting-star-297130_640.png",
+				"shuriken-153172_640.png",
+				"Silver_star.png",
+				"Van_Gogh_-_The_Starry_Night.jpg",
 			];
 			
             //OUTPUT: zoom in on one image
