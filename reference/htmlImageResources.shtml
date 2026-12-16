@@ -601,7 +601,7 @@
                     // create variables for element and source link
                     var newImage    = document.createElement("img");
                     var imageSource = new URL( sourcePrefix + imageArr[ i ], document.baseURI ).href
-                    
+                    console.log('imageSource: ' + imageSource);
                     // add source title, and click function
                     newImage.src    = imageSource;
                     newImage.title  = "Right click to copy image location:\n" 
@@ -675,7 +675,6 @@
                     planetArr, 
                     'planetID'
                 );
-				console.log('displaying gamebaoard')
                 displayImages( 
                     "../assets/gameBoard/", 
                     gameBoardArr, 
@@ -701,6 +700,7 @@
                     pacmanMiscArr, 
                     'pacmanMiscID'
                 );
+				console.log('displaying stars')
 				displayImages( 
                     "../assets/stars/", 
                     starsArr, 
@@ -782,9 +782,11 @@
 				<a href="#pacmanLargeID">Large</a> &ndash;
 				<a href="#pacmanMediumID">Medium</a> &ndash;
 				<a href="#pacmanSmallID">Small</a> &ndash;
-				<a href="#pacmanMiscID">Misc</a>
-				<strong>Stars:</strong>
-				<a href="#starsID">Stars</a>
+				<a href="#pacmanMiscID">Misc</a> &ndash;
+				<strong>Other:</strong> &ndash;
+				<a href="#starsID">Stars</a> &ndash;
+
+
 			</p>
 			<img id="bigImageID" />			
 
@@ -847,7 +849,7 @@
 
 			<h4>Stars</h4>
 			<p id="starsID"></p>
-			
+
 		</article>		
 	</body>
 </html>
