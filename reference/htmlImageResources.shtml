@@ -34,7 +34,7 @@
 				Sept 2026 - Changed title and some content. All is now connected to twagley.github - Wagley
 				Oct 30 2026 - Updated header and jquery link - Wagley
 				Dec 16, 2026 - Added stars from starry night demo. - Wagley
-				
+				Dec 16, 2026 - Added flowers from FlowerGarden demo. - Wagley
 		-->
 
         <script>
@@ -573,6 +573,24 @@
 				"Silver_star.png",
 				"Van_Gogh_-_The_Starry_Night.jpg",
 			];
+
+			var flowerArr = [
+				"Blue_Flower.png",
+				"dark_pink_flower.png",
+				"flower_pink.png",
+				"flower_pink2.png",
+				"flower_pink3.png",
+				"flower_pw.png",
+				"flower-52483_640.png",
+				"flower-ake.png",
+				"flower-red.png",
+				"hibiscus-318982_640.png",
+				"lily.png",
+				"not_flower.png",
+				"Saffron_Flower.png",
+				"Yellow_Flower_Edited.png",
+				"grass_bg.png"
+			];
 			
             //OUTPUT: zoom in on one image
             var showBigImage = function ( imageElement ) {
@@ -702,11 +720,16 @@
                     pacmanMiscArr, 
                     'pacmanMiscID'
                 );
-				console.log('displaying stars')
 				displayImages( 
                     "../assets/stars/", 
                     starsArr, 
                     'starsID'
+                );
+				console.log('displaying flowers')
+				displayImages( 
+                    "../assets/flowers/", 
+                    flowersArr, 
+                    'flowersID'
                 );
             }
         </script>
@@ -787,6 +810,7 @@
 				<a href="#pacmanMiscID">Misc</a> &ndash;
 				<strong>Other:</strong> &ndash;
 				<a href="#starsID">Stars</a> &ndash;
+				<a href="#flowersID">Flowers</a> &ndash;
 
 
 			</p>
@@ -851,6 +875,9 @@
 
 			<h4>Stars</h4>
 			<p id="starsID"></p>
+
+			<h4>Flowers</h4>
+			<p id="flowersID"></p>
 
 		</article>		
 	</body>
