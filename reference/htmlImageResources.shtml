@@ -558,6 +558,16 @@
 				"pacmanScore50.png",
 				"pacmanScorePoints.png",
 			];
+
+			var starsArr = [
+				"2000px-Star_full.svg.png",
+				"2000px-Star_Ouro.svg.png",
+				"Award_star_(gold).png",
+				"mercedes_star.png",
+				"pink_star_with_gold_trim_png_by_clipartcotttage-d78ehbp.png",
+				"shooting-star-297130_640.png assets/stars/shuriken-153172_640.png",
+				"Silver_star.png assets/stars/Van_Gogh_-_The_Starry_Night.jpg",
+			]
 			
             //OUTPUT: zoom in on one image
             var showBigImage = function ( imageElement ) {
@@ -688,6 +698,11 @@
                     "../assets/pacman/", 
                     pacmanMiscArr, 
                     'pacmanMiscID'
+                );
+				displayImages( 
+                    "../assets/stars/", 
+                    starsArr, 
+                    'starsId'
                 );
             }
         </script>
