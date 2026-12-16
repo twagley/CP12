@@ -574,7 +574,7 @@
 				"Van_Gogh_-_The_Starry_Night.jpg",
 			];
 
-			var flowerArr = [
+			var flowersArr = [
 				"Blue_Flower.png",
 				"dark_pink_flower.png",
 				"flower_pink.png",
