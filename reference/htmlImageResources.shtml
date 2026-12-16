@@ -9,7 +9,7 @@
 		<meta name="author" content="Dave Drapak">
 		<meta name="keywords" content="Halifax, Nova Scotia, computer programming, HTML, teaching, learning resources">
 
-	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css">
 		<script src="https://code.jquery.com/jquery-4.1.0.js"></script>
 		
 		<link rel="stylesheet" type="text/css" href="../css/general.css">
@@ -569,7 +569,7 @@
 				"pink_star_with_gold_trim_png_by_clipartcotttage-d78ehbp.png",
 				"shooting-star-297130_640.png assets/stars/shuriken-153172_640.png",
 				"Silver_star.png assets/stars/Van_Gogh_-_The_Starry_Night.jpg",
-			]
+			];
 			
             //OUTPUT: zoom in on one image
             var showBigImage = function ( imageElement ) {
@@ -783,6 +783,8 @@
 				<a href="#pacmanMediumID">Medium</a> &ndash;
 				<a href="#pacmanSmallID">Small</a> &ndash;
 				<a href="#pacmanMiscID">Misc</a>
+				<strong>Stars:</strong>
+				<a href="#starsID">Stars</a>
 			</p>
 			<img id="bigImageID" />			
 
@@ -842,6 +844,10 @@
 
 			<h4>Pacman: Misc images</h4>
 			<p id="pacmanMiscID"></p>
+
+			<h4>Stars</h4>
+			<p id="starsID"></p>
+			
 		</article>		
 	</body>
 </html>
