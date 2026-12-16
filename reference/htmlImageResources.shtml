@@ -704,7 +704,7 @@
 				displayImages( 
                     "../assets/stars/", 
                     starsArr, 
-                    'starsId'
+                    'starsID'
                 );
             }
         </script>
