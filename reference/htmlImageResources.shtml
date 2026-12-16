@@ -603,7 +603,6 @@
                     // create variables for element and source link
                     var newImage    = document.createElement("img");
                     var imageSource = new URL( sourcePrefix + imageArr[ i ], document.baseURI ).href
-                    console.log('imageSource: ' + imageSource);
                     // add source title, and click function
                     newImage.src    = imageSource;
                     newImage.title  = "Right click to copy image location:\n" 
